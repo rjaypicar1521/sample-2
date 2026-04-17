@@ -1,0 +1,7 @@
+﻿node_modules/
+.playwright-cli/
+.agents/
+.env
+.env.*
+!.env.example
+tmp_reference.html

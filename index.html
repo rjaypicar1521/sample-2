@@ -1,0 +1,151 @@
+﻿<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Build Style Replica | Tailwind + DaisyUI</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./src/output.css">
+</head>
+<body class="bg-stone-100 text-stone-900">
+  <header class="fixed inset-x-0 top-0 z-50 border-b border-white/15 bg-stone-950/70 text-white backdrop-blur">
+    <div class="mx-auto flex h-16 w-full max-w-7xl items-center justify-between px-4 sm:px-6">
+      <a class="text-xl font-extrabold tracking-tight">BUILD<span class="text-primary">.</span></a>
+      <nav class="hidden items-center gap-6 text-sm font-semibold md:flex">
+        <a href="#about" class="opacity-90 transition hover:opacity-100">About</a>
+        <a href="#projects" class="opacity-90 transition hover:opacity-100">Projects</a>
+        <a href="#services" class="opacity-90 transition hover:opacity-100">Services</a>
+        <a href="#team" class="opacity-90 transition hover:opacity-100">Team</a>
+        <a href="#contact" class="opacity-90 transition hover:opacity-100">Contact</a>
+      </nav>
+      <button class="btn btn-primary btn-sm px-4">Get a Quote</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="relative min-h-svh overflow-hidden">
+      <img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=2200&q=80" alt="construction" class="absolute inset-0 h-full w-full object-cover">
+      <div class="absolute inset-0 bg-black/45"></div>
+      <div class="relative mx-auto flex min-h-svh w-full max-w-7xl items-end px-4 pt-24 pb-16 sm:px-6">
+        <div class="hero-reveal max-w-3xl text-white">
+          <p class="mb-3 text-sm font-semibold tracking-wide text-stone-100/90">BUILD CONSTRUCTION GROUP</p>
+          <h1 class="text-balance text-4xl font-extrabold leading-tight sm:text-5xl lg:text-6xl">From Groundwork to Handover, One Team Owns the Build</h1>
+          <p class="mt-4 max-w-2xl text-base text-stone-100/90 sm:text-lg">Planning, engineering, and site delivery for commercial and residential projects with reliable milestones.</p>
+          <div class="mt-7 flex flex-wrap gap-3">
+            <a href="#projects" class="btn btn-primary px-6">View Projects</a>
+            <a href="#contact" class="btn btn-outline border-white text-white hover:bg-white hover:text-stone-950 px-6">Talk to Us</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="mx-auto grid w-full max-w-7xl gap-10 px-4 py-20 sm:px-6 lg:grid-cols-12">
+      <div class="lg:col-span-7">
+        <img src="https://images.unsplash.com/photo-1489515217757-5fd1be406fef?auto=format&fit=crop&w=1600&q=80" alt="about" class="h-[420px] w-full object-cover sm:h-[500px]">
+      </div>
+      <div class="lg:col-span-5">
+        <h2 class="text-3xl font-extrabold">About Company</h2>
+        <p class="mt-3 text-stone-700">We combine design intent, engineering rigor, and site execution under one delivery model. The result is fewer gaps between teams and faster decision cycles.</p>
+        <dl class="mt-8 space-y-5 border-t border-stone-300 pt-5">
+          <div>
+            <dt class="text-sm font-semibold text-stone-500">Architecture</dt>
+            <dd class="mt-1 font-semibold">Practical design tied to real site constraints</dd>
+          </div>
+          <div>
+            <dt class="text-sm font-semibold text-stone-500">Construction</dt>
+            <dd class="mt-1 font-semibold">Managed execution with safety and QA checkpoints</dd>
+          </div>
+          <div>
+            <dt class="text-sm font-semibold text-stone-500">Renovation</dt>
+            <dd class="mt-1 font-semibold">Operational upgrades with minimal disruption</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <section id="projects" class="border-y border-stone-300 bg-white py-20">
+      <div class="mx-auto w-full max-w-7xl px-4 sm:px-6">
+        <div class="mb-8 flex items-end justify-between gap-4">
+          <h2 class="text-3xl font-extrabold">Latest Projects</h2>
+          <a class="text-sm font-semibold text-primary">View all</a>
+        </div>
+        <div class="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+          <figure class="project-shot"><img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=900&q=80" alt="project"></figure>
+          <figure class="project-shot"><img src="https://images.unsplash.com/photo-1523413651479-597eb2da0ad6?auto=format&fit=crop&w=900&q=80" alt="project"></figure>
+          <figure class="project-shot"><img src="https://images.unsplash.com/photo-1518005020951-eccb494ad742?auto=format&fit=crop&w=900&q=80" alt="project"></figure>
+          <figure class="project-shot"><img src="https://images.unsplash.com/photo-1460317442991-0ec209397118?auto=format&fit=crop&w=900&q=80" alt="project"></figure>
+          <figure class="project-shot"><img src="https://images.unsplash.com/photo-1531834685032-c34bf0d84c77?auto=format&fit=crop&w=900&q=80" alt="project"></figure>
+          <figure class="project-shot"><img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=900&q=80" alt="project"></figure>
+          <figure class="project-shot"><img src="https://images.unsplash.com/photo-1487958449943-2429e8be8625?auto=format&fit=crop&w=900&q=80" alt="project"></figure>
+          <figure class="project-shot"><img src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=900&q=80" alt="project"></figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="mx-auto w-full max-w-7xl px-4 py-20 sm:px-6">
+      <h2 class="text-3xl font-extrabold">Our Services</h2>
+      <div class="mt-8 grid gap-8 md:grid-cols-3">
+        <article class="service-col">
+          <h3 class="text-xl font-bold">General Contracting</h3>
+          <p class="mt-2 text-stone-700">Scheduling, procurement, and site operations coordinated by one accountable team.</p>
+        </article>
+        <article class="service-col">
+          <h3 class="text-xl font-bold">Structural Works</h3>
+          <p class="mt-2 text-stone-700">Concrete, steel, and core systems delivered with milestone-based quality reviews.</p>
+        </article>
+        <article class="service-col">
+          <h3 class="text-xl font-bold">Project Management</h3>
+          <p class="mt-2 text-stone-700">Transparent budget and risk management with consistent stakeholder reporting.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="bg-stone-950 py-14 text-white">
+      <div class="mx-auto grid w-full max-w-7xl gap-4 px-4 sm:grid-cols-2 sm:px-6 lg:grid-cols-4">
+        <div><p class="text-4xl font-extrabold text-primary">451</p><p class="mt-1 text-sm text-stone-300">Completed projects</p></div>
+        <div><p class="text-4xl font-extrabold text-primary">532</p><p class="mt-1 text-sm text-stone-300">Happy clients</p></div>
+        <div><p class="text-4xl font-extrabold text-primary">299</p><p class="mt-1 text-sm text-stone-300">Issues resolved</p></div>
+        <div><p class="text-4xl font-extrabold text-primary">79</p><p class="mt-1 text-sm text-stone-300">Awards won</p></div>
+      </div>
+    </section>
+
+    <section id="team" class="mx-auto w-full max-w-7xl px-4 py-20 sm:px-6">
+      <h2 class="text-3xl font-extrabold">Our Team</h2>
+      <div class="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+        <article class="team-item"><img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=600&q=80" alt="team"><div><h3>Richard Wagner</h3><p>Civil Engineer</p></div></article>
+        <article class="team-item"><img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=600&q=80" alt="team"><div><h3>Lisa Anderson</h3><p>Architect</p></div></article>
+        <article class="team-item"><img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=600&q=80" alt="team"><div><h3>Tommy Atkins</h3><p>Site Supervisor</p></div></article>
+        <article class="team-item"><img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=600&q=80" alt="team"><div><h3>John Halpern</h3><p>Project Lead</p></div></article>
+      </div>
+    </section>
+
+    <section id="contact" class="border-y border-stone-300 bg-white py-20">
+      <div class="mx-auto grid w-full max-w-7xl gap-10 px-4 sm:px-6 lg:grid-cols-12">
+        <div class="lg:col-span-7">
+          <h2 class="text-3xl font-extrabold">Let’s Build Your Next Project</h2>
+          <p class="mt-3 max-w-2xl text-stone-700">Share your timeline, scope, and site details. We will send a clear delivery plan with milestone-based pricing.</p>
+        </div>
+        <form class="lg:col-span-5 space-y-3">
+          <input class="input input-bordered w-full rounded-none" placeholder="Name">
+          <input class="input input-bordered w-full rounded-none" placeholder="Email">
+          <textarea class="textarea textarea-bordered h-24 w-full rounded-none" placeholder="Project details"></textarea>
+          <button class="btn btn-primary w-full rounded-none">Send Inquiry</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-stone-900 py-8 text-stone-300">
+    <div class="mx-auto flex w-full max-w-7xl flex-col gap-2 px-4 text-sm sm:px-6 md:flex-row md:items-center md:justify-between">
+      <p>© 2026 Build Replica. All rights reserved.</p>
+      <div class="flex gap-4">
+        <a>Terms</a>
+        <a>Privacy</a>
+        <a>Contact</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
